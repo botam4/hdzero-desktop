@@ -1,0 +1,1 @@
+git make cmake ninja-build pkg-config binutils-mipsel-linux-gnu xxd g++-mingw-w64-x86-64-posix autoconf automake libtool

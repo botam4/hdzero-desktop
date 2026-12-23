@@ -1,0 +1,926 @@
+Hit:1 http://archive.ubuntu.com/ubuntu noble InRelease
+Hit:2 http://security.ubuntu.com/ubuntu noble-security InRelease
+Hit:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+git is already the newest version (1:2.43.0-1ubuntu7.5).
+make is already the newest version (4.3-4.1build2).
+cmake is already the newest version (3.28.3-1build7).
+ninja-build is already the newest version (1.11.1-2).
+pkg-config is already the newest version (1.8.1-2build1).
+binutils-mipsel-linux-gnu is already the newest version (2.42-2ubuntu1cross5).
+xxd is already the newest version (2:9.1.0016-1ubuntu7.22).
+g++-mingw-w64-x86-64-posix is already the newest version (13.2.0-6ubuntu1+26.1).
+autoconf is already the newest version (2.71-3).
+automake is already the newest version (1:1.16.5-1.3ubuntu1).
+libtool is already the newest version (2.4.7-7build1).
+0 upgraded, 0 newly installed, 0 to remove and 169 not upgraded.
+From https://github.com/Auburn/fpvDROID
+ * branch            3912f31b2db9358e6c08ee8f266e5685d094f433 -> FETCH_HEAD
+Submodule 'third_party/libusb' (https://github.com/libusb/libusb.git) registered for path 'third_party/libusb'
+Submodule 'third_party/wifi-sdr' (https://github.com/snokvist/wifi-sdr.git) registered for path 'third_party/wifi-sdr'
+Cloning into '/tmp/tmp.6i2wHFNkQB/third_party/libusb'...
+Cloning into '/tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr'...
+Submodule path 'third_party/libusb': checked out '15a7ebb4d426c5ce196684347d2b7cafad862626'
+Submodule path 'third_party/wifi-sdr': checked out 'a79f7010d1dcbfcae50a0ea06d918a926a5d96a5'
+From https://github.com/libusb/libusb
+ * tag                 v1.0.30    -> FETCH_HEAD
+Previous HEAD position was 15a7ebb4 libusb 1.0.29
+HEAD is now at 87a55632 libusb 1.0.30
+Submodule 'external/devourer' (https://github.com/snokvist/devourer) registered for path 'external/devourer'
+Cloning into '/tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer'...
+Submodule path 'external/devourer': checked out 'aa669e87aee57629516e8daf8a09a2035e2151e2'
+Windows kit v5: live receiver enabled, wifi-sdr disk recorder excluded
+autoreconf: export WARNINGS=
+autoreconf: Entering directory '.'
+autoreconf: configure.ac: not using Gettext
+autoreconf: running: aclocal --force -I m4
+autoreconf: configure.ac: tracing
+autoreconf: running: libtoolize --copy --force
+libtoolize: putting auxiliary files in '.'.
+libtoolize: copying file './ltmain.sh'
+libtoolize: putting macros in AC_CONFIG_MACRO_DIRS, 'm4'.
+libtoolize: copying file 'm4/libtool.m4'
+libtoolize: copying file 'm4/ltoptions.m4'
+libtoolize: copying file 'm4/ltsugar.m4'
+libtoolize: copying file 'm4/ltversion.m4'
+libtoolize: copying file 'm4/lt~obsolete.m4'
+autoreconf: configure.ac: not using Intltool
+autoreconf: configure.ac: not using Gtkdoc
+autoreconf: running: aclocal --force -I m4
+autoreconf: running: /usr/bin/autoconf --force
+autoreconf: running: /usr/bin/autoheader --force
+autoreconf: running: automake --add-missing --copy --force-missing
+configure.ac:23: installing './compile'
+configure.ac:27: installing './config.guess'
+configure.ac:27: installing './config.sub'
+configure.ac:26: installing './install-sh'
+configure.ac:26: installing './missing'
+Makefile.am: installing './INSTALL'
+examples/Makefile.am: installing './depcomp'
+parallel-tests: installing './test-driver'
+autoreconf: Leaving directory '.'
+checking for x86_64-w64-mingw32-gcc... x86_64-w64-mingw32-gcc-posix
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.exe
+checking for suffix of executables... .exe
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether x86_64-w64-mingw32-gcc-posix accepts -g... yes
+checking for x86_64-w64-mingw32-gcc-posix option to enable C11 features... none needed
+checking whether x86_64-w64-mingw32-gcc-posix understands -c and -o together... yes
+checking whether the compiler supports GNU C++... yes
+checking whether x86_64-w64-mingw32-g++-posix accepts -g... yes
+checking for x86_64-w64-mingw32-g++-posix option to enable C++11 features... none needed
+checking for inline... inline
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... gawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports the include directive... yes (GNU style)
+checking whether make supports nested variables... yes
+checking dependency style of x86_64-w64-mingw32-gcc-posix... gcc3
+checking dependency style of x86_64-w64-mingw32-g++-posix... gcc3
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-w64-mingw32
+checking how to print strings... printf
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by x86_64-w64-mingw32-gcc-posix... /usr/bin/x86_64-w64-mingw32-ld
+checking if the linker (/usr/bin/x86_64-w64-mingw32-ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/x86_64-w64-mingw32-nm -B
+checking the name lister (/usr/bin/x86_64-w64-mingw32-nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-w64-mingw32 format... func_convert_file_nix_to_w32
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/x86_64-w64-mingw32-ld option to reload object files... -r
+checking for x86_64-w64-mingw32-file... no
+checking for file... file
+checking for x86_64-w64-mingw32-objdump... x86_64-w64-mingw32-objdump
+checking how to recognize dependent libraries... file_magic ^x86 archive import|^x86 DLL
+checking for x86_64-w64-mingw32-dlltool... x86_64-w64-mingw32-dlltool
+checking how to associate runtime and link libraries... func_cygming_dll_for_implib
+checking for x86_64-w64-mingw32-ar... x86_64-w64-mingw32-ar
+checking for archiver @FILE support... @
+checking for x86_64-w64-mingw32-strip... x86_64-w64-mingw32-strip
+checking for x86_64-w64-mingw32-ranlib... x86_64-w64-mingw32-ranlib
+checking command to parse /usr/bin/x86_64-w64-mingw32-nm -B output from x86_64-w64-mingw32-gcc-posix object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for x86_64-w64-mingw32-mt... no
+checking for mt... no
+checking if : is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... no
+checking for objdir... .libs
+checking if x86_64-w64-mingw32-gcc-posix supports -fno-rtti -fno-exceptions... no
+checking for x86_64-w64-mingw32-gcc-posix option to produce PIC... -DDLL_EXPORT -DPIC
+checking if x86_64-w64-mingw32-gcc-posix PIC flag -DDLL_EXPORT -DPIC works... yes
+checking if x86_64-w64-mingw32-gcc-posix static flag -static works... yes
+checking if x86_64-w64-mingw32-gcc-posix supports -c -o file.o... yes
+checking if x86_64-w64-mingw32-gcc-posix supports -c -o file.o... (cached) yes
+checking whether the x86_64-w64-mingw32-gcc-posix linker (/usr/bin/x86_64-w64-mingw32-ld) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... yes
+checking dynamic linker characteristics... Win32 ld.exe
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking how to run the C++ preprocessor... x86_64-w64-mingw32-g++-posix -E
+checking for ld used by x86_64-w64-mingw32-g++-posix... /usr/bin/x86_64-w64-mingw32-ld
+checking if the linker (/usr/bin/x86_64-w64-mingw32-ld) is GNU ld... yes
+checking whether the x86_64-w64-mingw32-g++-posix linker (/usr/bin/x86_64-w64-mingw32-ld) supports shared libraries... yes
+checking for x86_64-w64-mingw32-g++-posix option to produce PIC... -DDLL_EXPORT -DPIC
+checking if x86_64-w64-mingw32-g++-posix PIC flag -DDLL_EXPORT -DPIC works... yes
+checking if x86_64-w64-mingw32-g++-posix static flag -static works... yes
+checking if x86_64-w64-mingw32-g++-posix supports -c -o file.o... yes
+checking if x86_64-w64-mingw32-g++-posix supports -c -o file.o... (cached) yes
+checking whether the x86_64-w64-mingw32-g++-posix linker (/usr/bin/x86_64-w64-mingw32-ld) supports shared libraries... yes
+checking dynamic linker characteristics... Win32 ld.exe
+checking how to hardcode library paths into programs... immediate
+checking for x86_64-w64-mingw32-windres... x86_64-w64-mingw32-windres
+checking whether make supports nested variables... (cached) yes
+checking if x86_64-w64-mingw32-gcc-posix supports -std=gnu11... yes
+checking operating system... Windows
+checking for struct timespec... yes
+checking for sys/time.h... yes
+checking if linker supports --add-stdcall-alias... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating libusb-1.0.pc
+config.status: creating Makefile
+config.status: creating libusb/Makefile
+config.status: creating examples/Makefile
+config.status: creating tests/Makefile
+config.status: creating doc/Makefile
+config.status: creating doc/doxygen.cfg
+config.status: creating config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+make  all-recursive
+make[1]: Entering directory '/tmp/tmp.6i2wHFNkQB/third_party/libusb'
+Making all in libusb
+make[2]: Entering directory '/tmp/tmp.6i2wHFNkQB/third_party/libusb/libusb'
+  CC       core.lo
+  CC       descriptor.lo
+  CC       hotplug.lo
+  CC       io.lo
+  CC       strerror.lo
+  CC       sync.lo
+  RC       libusb-1.0.lo
+  CC       os/windows_common.lo
+  CC       os/windows_usbdk.lo
+  CC       os/windows_winusb.lo
+  CC       os/events_windows.lo
+  CC       os/threads_windows.lo
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4219:21: warning: array subscript 'struct libusb_interface_descriptor[0]' is partly outside array bounds of 'char[41]' [-Warray-bounds=]
+ 4219 |         id->bLength = LIBUSB_DT_INTERFACE_SIZE;
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset 9 into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4220:29: warning: array subscript 'struct libusb_interface_descriptor[0]' is partly outside array bounds of 'char[41]' [-Warray-bounds=]
+ 4220 |         id->bDescriptorType = LIBUSB_DT_INTERFACE;
+      |         ~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset 9 into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4221:30: warning: array subscript 'struct libusb_interface_descriptor[0]' is partly outside array bounds of 'char[41]' [-Warray-bounds=]
+ 4221 |         id->bInterfaceNumber = 0;
+      |         ~~~~~~~~~~~~~~~~~~~~~^~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset 9 into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4222:31: warning: array subscript 'struct libusb_interface_descriptor[0]' is partly outside array bounds of 'char[41]' [-Warray-bounds=]
+ 4222 |         id->bAlternateSetting = 0;
+      |         ~~~~~~~~~~~~~~~~~~~~~~^~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset 9 into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4223:27: warning: array subscript 'struct libusb_interface_descriptor[0]' is partly outside array bounds of 'char[41]' [-Warray-bounds=]
+ 4223 |         id->bNumEndpoints = num_endpoints;
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset 9 into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4224:29: warning: array subscript 'struct libusb_interface_descriptor[0]' is partly outside array bounds of 'char[41]' [-Warray-bounds=]
+ 4224 |         id->bInterfaceClass = 3;
+      |         ~~~~~~~~~~~~~~~~~~~~^~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset 9 into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4225:32: warning: array subscript 'struct libusb_interface_descriptor[0]' is partly outside array bounds of 'char[41]' [-Warray-bounds=]
+ 4225 |         id->bInterfaceSubClass = 0;
+      |         ~~~~~~~~~~~~~~~~~~~~~~~^~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset 9 into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4226:32: warning: array subscript 'struct libusb_interface_descriptor[0]' is partly outside array bounds of 'char[41]' [-Warray-bounds=]
+ 4226 |         id->bInterfaceProtocol = 0;
+      |         ~~~~~~~~~~~~~~~~~~~~~~~^~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset 9 into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4227:24: warning: array subscript 'struct libusb_interface_descriptor[0]' is partly outside array bounds of 'char[41]' [-Warray-bounds=]
+ 4227 |         id->iInterface = 0;
+      |         ~~~~~~~~~~~~~~~^~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset 9 into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4233:29: warning: array subscript 'struct libusb_endpoint_descriptor[0]' is partly outside array bounds of 'char[41]' [-Warray-bounds=]
+ 4233 |                 ed->bLength = LIBUSB_DT_ENDPOINT_SIZE;
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset 27 into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4234:37: warning: array subscript 'struct libusb_endpoint_descriptor[0]' is partly outside array bounds of 'char[41]' [-Warray-bounds=]
+ 4234 |                 ed->bDescriptorType = LIBUSB_DT_ENDPOINT;
+      |                 ~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset 27 into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4235:38: warning: array subscript 'struct libusb_endpoint_descriptor[0]' is partly outside array bounds of 'char[41]' [-Warray-bounds=]
+ 4235 |                 ed->bEndpointAddress = HID_IN_EP;
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset 27 into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4236:34: warning: array subscript 'struct libusb_endpoint_descriptor[0]' is partly outside array bounds of 'char[41]' [-Warray-bounds=]
+ 4236 |                 ed->bmAttributes = 3;
+      |                 ~~~~~~~~~~~~~~~~~^~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset 27 into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4237:36: warning: array subscript 'struct libusb_endpoint_descriptor[0]' is partly outside array bounds of 'char[41]' [-Warray-bounds=]
+ 4237 |                 ed->wMaxPacketSize = hid_priv->input_report_size - 1;
+      |                 ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset 27 into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4238:31: warning: array subscript 'struct libusb_endpoint_descriptor[0]' is partly outside array bounds of 'char[41]' [-Warray-bounds=]
+ 4238 |                 ed->bInterval = 10;
+      |                 ~~~~~~~~~~~~~~^~~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset 27 into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4243:29: warning: array subscript 'struct libusb_endpoint_descriptor[0]' is partly outside array bounds of 'struct libusb_endpoint_descriptor[1]' [-Warray-bounds=]
+ 4243 |                 ed->bLength = LIBUSB_DT_ENDPOINT_SIZE;
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset [27, 41] into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+os/windows_winusb.c:4187:14: note: at offset [34, 41] into object 'tmp' of size 41
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4244:37: warning: array subscript 'struct libusb_endpoint_descriptor[0]' is partly outside array bounds of 'struct libusb_endpoint_descriptor[1]' [-Warray-bounds=]
+ 4244 |                 ed->bDescriptorType = LIBUSB_DT_ENDPOINT;
+      |                 ~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset [27, 41] into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+os/windows_winusb.c:4187:14: note: at offset [34, 41] into object 'tmp' of size 41
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4245:38: warning: array subscript 'struct libusb_endpoint_descriptor[0]' is partly outside array bounds of 'struct libusb_endpoint_descriptor[1]' [-Warray-bounds=]
+ 4245 |                 ed->bEndpointAddress = HID_OUT_EP;
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset [27, 41] into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+os/windows_winusb.c:4187:14: note: at offset [34, 41] into object 'tmp' of size 41
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4246:34: warning: array subscript 'struct libusb_endpoint_descriptor[0]' is partly outside array bounds of 'struct libusb_endpoint_descriptor[1]' [-Warray-bounds=]
+ 4246 |                 ed->bmAttributes = 3;
+      |                 ~~~~~~~~~~~~~~~~~^~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset [27, 41] into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+os/windows_winusb.c:4187:14: note: at offset [34, 41] into object 'tmp' of size 41
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4247:36: warning: array subscript 'struct libusb_endpoint_descriptor[0]' is partly outside array bounds of 'struct libusb_endpoint_descriptor[1]' [-Warray-bounds=]
+ 4247 |                 ed->wMaxPacketSize = hid_priv->output_report_size - 1;
+      |                 ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset [27, 41] into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+os/windows_winusb.c:4187:14: note: at offset [34, 41] into object 'tmp' of size 41
+In function '_hid_get_config_descriptor',
+    inlined from '_hid_get_descriptor.isra' at os/windows_winusb.c:4406:11:
+os/windows_winusb.c:4248:31: warning: array subscript 'struct libusb_endpoint_descriptor[0]' is partly outside array bounds of 'struct libusb_endpoint_descriptor[1]' [-Warray-bounds=]
+ 4248 |                 ed->bInterval = 10;
+      |                 ~~~~~~~~~~~~~~^~~~
+os/windows_winusb.c: In function '_hid_get_descriptor.isra':
+os/windows_winusb.c:4187:14: note: at offset [27, 41] into object 'tmp' of size 41
+ 4187 |         char tmp[HID_MAX_CONFIG_DESC_SIZE];
+      |              ^~~
+os/windows_winusb.c:4187:14: note: at offset [34, 41] into object 'tmp' of size 41
+  CCLD     libusb-1.0.la
+  DLLTOOL  .libs/libusb-1.0.dll.a
+make[2]: Leaving directory '/tmp/tmp.6i2wHFNkQB/third_party/libusb/libusb'
+make[2]: Entering directory '/tmp/tmp.6i2wHFNkQB/third_party/libusb'
+make[2]: Leaving directory '/tmp/tmp.6i2wHFNkQB/third_party/libusb'
+make[1]: Leaving directory '/tmp/tmp.6i2wHFNkQB/third_party/libusb'
+Making install in libusb
+make[1]: Entering directory '/tmp/tmp.6i2wHFNkQB/third_party/libusb/libusb'
+make[2]: Entering directory '/tmp/tmp.6i2wHFNkQB/third_party/libusb/libusb'
+ /usr/bin/mkdir -p '/tmp/tmp.6i2wHFNkQB/usb/lib'
+ /bin/bash ../libtool   --mode=install /usr/bin/install -c   libusb-1.0.la '/tmp/tmp.6i2wHFNkQB/usb/lib'
+libtool: install: /usr/bin/install -c .libs/libusb-1.0.dll.a /tmp/tmp.6i2wHFNkQB/usb/lib/libusb-1.0.dll.a
+libtool: install: base_file=`basename libusb-1.0.la`
+libtool: install:  dlpath=`/bin/bash 2>&1 -c '. .libs/'libusb-1.0.la'i; echo libusb-1.0.dll'`
+libtool: install:  dldir=/tmp/tmp.6i2wHFNkQB/usb/lib/`dirname ../bin/libusb-1.0.dll`
+libtool: install:  test -d /tmp/tmp.6i2wHFNkQB/usb/lib/../bin || mkdir -p /tmp/tmp.6i2wHFNkQB/usb/lib/../bin
+libtool: install:  /usr/bin/install -c .libs/libusb-1.0.dll /tmp/tmp.6i2wHFNkQB/usb/lib/../bin/libusb-1.0.dll
+libtool: install:  chmod a+x /tmp/tmp.6i2wHFNkQB/usb/lib/../bin/libusb-1.0.dll
+libtool: install:  if test -n '' && test -n 'x86_64-w64-mingw32-strip --strip-unneeded'; then eval 'x86_64-w64-mingw32-strip --strip-unneeded /tmp/tmp.6i2wHFNkQB/usb/lib/../bin/libusb-1.0.dll' || exit 0; fi
+libtool: install: /usr/bin/install -c .libs/libusb-1.0.lai /tmp/tmp.6i2wHFNkQB/usb/lib/libusb-1.0.la
+ /usr/bin/mkdir -p '/tmp/tmp.6i2wHFNkQB/usb/include/libusb-1.0'
+ /usr/bin/install -c -m 644 libusb.h '/tmp/tmp.6i2wHFNkQB/usb/include/libusb-1.0'
+make[2]: Leaving directory '/tmp/tmp.6i2wHFNkQB/third_party/libusb/libusb'
+make[1]: Leaving directory '/tmp/tmp.6i2wHFNkQB/third_party/libusb/libusb'
+make[1]: Entering directory '/tmp/tmp.6i2wHFNkQB/third_party/libusb'
+make[2]: Entering directory '/tmp/tmp.6i2wHFNkQB/third_party/libusb'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/tmp/tmp.6i2wHFNkQB/usb/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libusb-1.0.pc '/tmp/tmp.6i2wHFNkQB/usb/lib/pkgconfig'
+make[2]: Leaving directory '/tmp/tmp.6i2wHFNkQB/third_party/libusb'
+make[1]: Leaving directory '/tmp/tmp.6i2wHFNkQB/third_party/libusb'
+Windows kit v5: both libusb header paths passed
+-- The C compiler identification is GNU 13.0.0
+-- The CXX compiler identification is GNU 13.0.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/x86_64-w64-mingw32-gcc-posix - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/x86_64-w64-mingw32-g++-posix - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Git: /usr/bin/git (found version "2.43.0") 
+-- applied wifi-sdr-0001-playrx-stream.patch to /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr
+-- applied devourer-0001-playrx-usb.patch to /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer
+-- wifi-sdr: devourer from /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer
+-- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1") 
+-- Checking for module 'libusb-1.0'
+--   Found libusb-1.0, version 1.0.30
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+CMake Warning at /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/CMakeLists.txt:1179 (message):
+  OpenSSL not found: the station crypto selftests (supplicant, station_sm,
+  ccmp_framing, sta_client_headless) are NOT built on this host
+
+
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Configuring done (2.2s)
+-- Generating done (0.1s)
+-- Build files have been written to: /tmp/tmp.6i2wHFNkQB/out
+[1/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/burst_lock.cpp.obj
+[2/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/acquire.cpp.obj
+[3/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/carrier_span.cpp.obj
+[4/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/channel_filter.cpp.obj
+[5/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/video.cpp.obj
+In file included from /tmp/tmp.6i2wHFNkQB/native/dsp/video.cpp:24:
+/tmp/tmp.6i2wHFNkQB/native/dsp/video.cpp: In member function ‘void kp::Decoder::acquire()’:
+/tmp/tmp.6i2wHFNkQB/native/dsp/video.cpp:560:15: warning: unknown conversion type character ‘z’ in format [-Wformat=]
+  560 |       KP_LOGD("video acq: sign %+.0f tip %.2f blank %.2f, %zu pulses, score %.2f", sgn, ps->levels.tip,
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:14:56: note: in definition of macro ‘KP_LOGD’
+   14 | #define KP_LOGD(...) ::kp::logf(::kp::LogLevel::Debug, __VA_ARGS__)
+      |                                                        ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/video.cpp:560:60: note: format string is defined here
+  560 |       KP_LOGD("video acq: sign %+.0f tip %.2f blank %.2f, %zu pulses, score %.2f", sgn, ps->levels.tip,
+      |                                                            ^
+/tmp/tmp.6i2wHFNkQB/native/dsp/video.cpp:560:15: warning: format ‘%f’ expects argument of type ‘double’, but argument 6 has type ‘long long unsigned int’ [-Wformat=]
+  560 |       KP_LOGD("video acq: sign %+.0f tip %.2f blank %.2f, %zu pulses, score %.2f", sgn, ps->levels.tip,
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  561 |               ps->levels.blank, ps->pulses, ps->score);
+      |                                 ~~~~~~~~~~
+      |                                     |
+      |                                     long long unsigned int
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:14:56: note: in definition of macro ‘KP_LOGD’
+   14 | #define KP_LOGD(...) ::kp::logf(::kp::LogLevel::Debug, __VA_ARGS__)
+      |                                                        ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/video.cpp:560:80: note: format string is defined here
+  560 |       KP_LOGD("video acq: sign %+.0f tip %.2f blank %.2f, %zu pulses, score %.2f", sgn, ps->levels.tip,
+      |                                                                             ~~~^
+      |                                                                                |
+      |                                                                                double
+      |                                                                             %.2lld
+/tmp/tmp.6i2wHFNkQB/native/dsp/video.cpp:560:15: warning: too many arguments for format [-Wformat-extra-args]
+  560 |       KP_LOGD("video acq: sign %+.0f tip %.2f blank %.2f, %zu pulses, score %.2f", sgn, ps->levels.tip,
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:14:56: note: in definition of macro ‘KP_LOGD’
+   14 | #define KP_LOGD(...) ::kp::logf(::kp::LogLevel::Debug, __VA_ARGS__)
+      |                                                        ^~~~~~~~~~~
+[6/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/dc_restore.cpp.obj
+[7/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/field_rhythm.cpp.obj
+[8/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/deinterlace.cpp.obj
+[9/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/fold.cpp.obj
+[10/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/filter_colour.cpp.obj
+[11/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/demod.cpp.obj
+[12/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/line_hold.cpp.obj
+[13/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/line_draw.cpp.obj
+[14/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/picture_filters.cpp.obj
+[15/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/line_separator.cpp.obj
+[16/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/step_grid.cpp.obj
+[17/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/spectrum.cpp.obj
+[18/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/sync_levels.cpp.obj
+[19/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/digital.cpp.obj
+[20/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/torn_lines.cpp.obj
+[21/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/vert_sync.cpp.obj
+[22/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/log.cpp.obj
+[23/132] Building CXX object CMakeFiles/hdz_dsp.dir/dsp/hdz/tables.cpp.obj
+[24/132] Building CXX object CMakeFiles/fpvdroid_dsp.dir/dsp/wifi.cpp.obj
+[25/132] Linking CXX static library libfpvdroid_dsp.a
+[26/132] Building CXX object CMakeFiles/hdz_dsp.dir/dsp/hdz/fft.cpp.obj
+[27/132] Building CXX object CMakeFiles/hdz_dsp.dir/dsp/hdz/resample.cpp.obj
+[28/132] Building CXX object CMakeFiles/hdz_dsp.dir/dsp/hdz/channel.cpp.obj
+[29/132] Building CXX object CMakeFiles/hdz_dsp.dir/dsp/hdz/datalink.cpp.obj
+[30/132] Building CXX object CMakeFiles/hdz_dsp.dir/dsp/hdz/hdz.cpp.obj
+[31/132] Building CXX object CMakeFiles/hdz_dsp.dir/dsp/hdz/select.cpp.obj
+[32/132] Building CXX object CMakeFiles/hdz_dsp.dir/dsp/hdz/prefix.cpp.obj
+[33/132] Building CXX object CMakeFiles/hdz_dsp.dir/dsp/hdz/frontend.cpp.obj
+[34/132] Building CXX object CMakeFiles/hdz_dsp.dir/dsp/hdz/doubt.cpp.obj
+[35/132] MIPS16e2 c2hbench8822b @ 0x80000230
+[36/132] MIPS16e2 c2hbench8822c @ 0x8003003c
+[37/132] MIPS16e2 latime8822b @ 0x80000230
+[38/132] MIPS16e2 latime8822c @ 0x8003003c
+[39/132] MIPS16e2 marker8822b @ 0x80000230
+[40/132] MIPS16e2 marker8822c @ 0x8003003c
+[41/132] MIPS16e2 packbench8822b @ 0x80000230
+[42/132] MIPS16e2 rfrate8822c @ 0x8003003c
+[43/132] MIPS16e2 shipbench8822b @ 0x80000230
+[44/132] MIPS16e2 stream8822b @ 0x80000230
+[45/132] Building CXX object CMakeFiles/hdz_dsp.dir/dsp/hdz/frames.cpp.obj
+[46/132] MIPS16e2 stream8822c @ 0x8003003c
+[47/132] MIPS16e2 tx914sweep8822b @ 0x80000230
+[48/132] MIPS16e2 txbench8822b @ 0x80000230
+[49/132] MIPS16e2 txfsk8822b @ 0x80000230
+[50/132] MIPS16e2 txlok8822b @ 0x80000230
+[51/132] MIPS16e2 txvid8822b @ 0x80000230
+[52/132] Building CXX object CMakeFiles/hdz_dsp.dir/dsp/hdz/skip_count.cpp.obj
+[53/132] Building CXX object CMakeFiles/hdz_dsp.dir/dsp/hdz/blocks.cpp.obj
+[54/132] Linking CXX static library libhdz_dsp.a
+[55/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/HalmacCfgParam.cpp.obj
+[56/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/radio_hdz.cpp.obj
+In file included from /tmp/tmp.6i2wHFNkQB/native/radio/radio_hdz.cpp:13:
+/tmp/tmp.6i2wHFNkQB/native/radio/radio_hdz.cpp: In member function ‘bool kp::Radio::start_hdz_steps()’:
+/tmp/tmp.6i2wHFNkQB/native/radio/radio_hdz.cpp:115:11: warning: unknown conversion type character ‘z’ in format [-Wformat=]
+  115 |   KP_LOGI("scan: HDZero, %zu of %zu channels to try", _hdz_try.size(), kHdzChannels.size());
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/radio_hdz.cpp:115:27: note: format string is defined here
+  115 |   KP_LOGI("scan: HDZero, %zu of %zu channels to try", _hdz_try.size(), kHdzChannels.size());
+      |                           ^
+/tmp/tmp.6i2wHFNkQB/native/radio/radio_hdz.cpp:115:11: warning: unknown conversion type character ‘z’ in format [-Wformat=]
+  115 |   KP_LOGI("scan: HDZero, %zu of %zu channels to try", _hdz_try.size(), kHdzChannels.size());
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/radio_hdz.cpp:115:34: note: format string is defined here
+  115 |   KP_LOGI("scan: HDZero, %zu of %zu channels to try", _hdz_try.size(), kHdzChannels.size());
+      |                                  ^
+/tmp/tmp.6i2wHFNkQB/native/radio/radio_hdz.cpp:115:11: warning: too many arguments for format [-Wformat-extra-args]
+  115 |   KP_LOGI("scan: HDZero, %zu of %zu channels to try", _hdz_try.size(), kHdzChannels.size());
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+[57/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/analog_gain.cpp.obj
+[58/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/blind_spot_repair.cpp.obj
+[59/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/combine.cpp.obj
+[60/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/radio_status.cpp.obj
+[61/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/radio.cpp.obj
+In file included from /tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:10:
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp: In member function ‘void kp::Radio::begin_scan()’:
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:461:11: warning: unknown conversion type character ‘z’ in format [-Wformat=]
+  461 |   KP_LOGI("radio: scan, %zu steps", plan.size());
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:461:26: note: format string is defined here
+  461 |   KP_LOGI("radio: scan, %zu steps", plan.size());
+      |                          ^
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:461:11: warning: too many arguments for format [-Wformat-extra-args]
+  461 |   KP_LOGI("radio: scan, %zu steps", plan.size());
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp: In member function ‘void kp::Radio::begin_sweep()’:
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:475:11: warning: unknown conversion type character ‘z’ in format [-Wformat=]
+  475 |   KP_LOGI("radio: sweep %.0f..%.0f MHz, %zu steps a pass", lo / 1e6, hi / 1e6, plan.size());
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:475:42: note: format string is defined here
+  475 |   KP_LOGI("radio: sweep %.0f..%.0f MHz, %zu steps a pass", lo / 1e6, hi / 1e6, plan.size());
+      |                                          ^
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:475:11: warning: too many arguments for format [-Wformat-extra-args]
+  475 |   KP_LOGI("radio: sweep %.0f..%.0f MHz, %zu steps a pass", lo / 1e6, hi / 1e6, plan.size());
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp: In member function ‘void kp::Radio::finish_scan()’:
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:743:11: warning: unknown conversion type character ‘z’ in format [-Wformat=]
+  743 |   KP_LOGI("scan: done, %zu pilot(s), %zu extra step(s), %zu HDZero channel(s) tried%s", _pilots.list().size(),
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:743:25: note: format string is defined here
+  743 |   KP_LOGI("scan: done, %zu pilot(s), %zu extra step(s), %zu HDZero channel(s) tried%s", _pilots.list().size(),
+      |                         ^
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:743:11: warning: unknown conversion type character ‘z’ in format [-Wformat=]
+  743 |   KP_LOGI("scan: done, %zu pilot(s), %zu extra step(s), %zu HDZero channel(s) tried%s", _pilots.list().size(),
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:743:39: note: format string is defined here
+  743 |   KP_LOGI("scan: done, %zu pilot(s), %zu extra step(s), %zu HDZero channel(s) tried%s", _pilots.list().size(),
+      |                                       ^
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:743:11: warning: unknown conversion type character ‘z’ in format [-Wformat=]
+  743 |   KP_LOGI("scan: done, %zu pilot(s), %zu extra step(s), %zu HDZero channel(s) tried%s", _pilots.list().size(),
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:743:58: note: format string is defined here
+  743 |   KP_LOGI("scan: done, %zu pilot(s), %zu extra step(s), %zu HDZero channel(s) tried%s", _pilots.list().size(),
+      |                                                          ^
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:743:11: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘std::vector<kp::Pilot>::size_type’ {aka ‘long long unsigned int’} [-Wformat=]
+  743 |   KP_LOGI("scan: done, %zu pilot(s), %zu extra step(s), %zu HDZero channel(s) tried%s", _pilots.list().size(),
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  ~~~~~~~~~~~~~~~~~~~~~
+      |                                                                                                            |
+      |                                                                                                            std::vector<kp::Pilot>::size_type {aka long long unsigned int}
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:743:85: note: format string is defined here
+  743 |   KP_LOGI("scan: done, %zu pilot(s), %zu extra step(s), %zu HDZero channel(s) tried%s", _pilots.list().size(),
+      |                                                                                    ~^
+      |                                                                                     |
+      |                                                                                     char*
+      |                                                                                    %lld
+/tmp/tmp.6i2wHFNkQB/native/radio/radio.cpp:743:11: warning: too many arguments for format [-Wformat-extra-args]
+  743 |   KP_LOGI("scan: done, %zu pilot(s), %zu extra step(s), %zu HDZero channel(s) tried%s", _pilots.list().size(),
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+[62/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/fallback_policy.cpp.obj
+In file included from /tmp/tmp.6i2wHFNkQB/native/radio/fallback_policy.cpp:5:
+/tmp/tmp.6i2wHFNkQB/native/radio/fallback_policy.cpp: In member function ‘bool kp::FallbackPolicy::stream_restarted(int64_t, double)’:
+/tmp/tmp.6i2wHFNkQB/native/radio/fallback_policy.cpp:86:11: warning: unknown conversion type character ‘z’ in format [-Wformat=]
+   86 |   KP_LOGW("radio: 40 MS/s restarted %zu times in %lld s: watching at 20 MS/s from now on", _restarts.size(),
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:16:55: note: in definition of macro ‘KP_LOGW’
+   16 | #define KP_LOGW(...) ::kp::logf(::kp::LogLevel::Warn, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/fallback_policy.cpp:86:38: note: format string is defined here
+   86 |   KP_LOGW("radio: 40 MS/s restarted %zu times in %lld s: watching at 20 MS/s from now on", _restarts.size(),
+      |                                      ^
+/tmp/tmp.6i2wHFNkQB/native/radio/fallback_policy.cpp:86:11: warning: too many arguments for format [-Wformat-extra-args]
+   86 |   KP_LOGW("radio: 40 MS/s restarted %zu times in %lld s: watching at 20 MS/s from now on", _restarts.size(),
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:16:55: note: in definition of macro ‘KP_LOGW’
+   16 | #define KP_LOGW(...) ::kp::logf(::kp::LogLevel::Warn, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+[63/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/frame_gate.cpp.obj
+[64/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/radio_watch.cpp.obj
+[65/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/gain_control.cpp.obj
+[66/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/hdz_scan.cpp.obj
+[67/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/osd_draw.cpp.obj
+[68/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/pilots.cpp.obj
+[69/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/scan.cpp.obj
+[70/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/steps.cpp.obj
+[71/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/recording.cpp.obj
+In file included from /tmp/tmp.6i2wHFNkQB/native/radio/recording.cpp:16:
+/tmp/tmp.6i2wHFNkQB/native/radio/recording.cpp: In constructor ‘kp::Recording::Take::Take(std::string, const kp::Recording::Stream&, double, size_t, size_t, size_t)’:
+/tmp/tmp.6i2wHFNkQB/native/radio/recording.cpp:159:13: warning: unknown conversion type character ‘z’ in format [-Wformat=]
+  159 |     KP_LOGI("record: %.1f s at %.0f MS/s -> %s.pk48, up to %zu MB packed held in memory", seconds, first.fs / 1e6,
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/recording.cpp:159:61: note: format string is defined here
+  159 |     KP_LOGI("record: %.1f s at %.0f MS/s -> %s.pk48, up to %zu MB packed held in memory", seconds, first.fs / 1e6,
+      |                                                             ^
+/tmp/tmp.6i2wHFNkQB/native/radio/recording.cpp:159:13: warning: too many arguments for format [-Wformat-extra-args]
+  159 |     KP_LOGI("record: %.1f s at %.0f MS/s -> %s.pk48, up to %zu MB packed held in memory", seconds, first.fs / 1e6,
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/recording.cpp: In member function ‘void kp::Recording::Take::write_loop()’:
+/tmp/tmp.6i2wHFNkQB/native/radio/recording.cpp:267:13: warning: unknown conversion type character ‘z’ in format [-Wformat=]
+  267 |     KP_LOGI("record: %s, %llu samples -> %s.pk48, %llu banks left out; written out %.1f s after the stream part ended "
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  268 |             "(queued at most %zu banks and %zu MB packed)", how == End::Cut ? "cut short" : "done",
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/recording.cpp:268:31: note: format string is defined here
+  268 |             "(queued at most %zu banks and %zu MB packed)", how == End::Cut ? "cut short" : "done",
+      |                               ^
+/tmp/tmp.6i2wHFNkQB/native/radio/recording.cpp:267:13: warning: unknown conversion type character ‘z’ in format [-Wformat=]
+  267 |     KP_LOGI("record: %s, %llu samples -> %s.pk48, %llu banks left out; written out %.1f s after the stream part ended "
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  268 |             "(queued at most %zu banks and %zu MB packed)", how == End::Cut ? "cut short" : "done",
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/recording.cpp:268:45: note: format string is defined here
+  268 |             "(queued at most %zu banks and %zu MB packed)", how == End::Cut ? "cut short" : "done",
+      |                                             ^
+/tmp/tmp.6i2wHFNkQB/native/radio/recording.cpp:267:13: warning: too many arguments for format [-Wformat-extra-args]
+  267 |     KP_LOGI("record: %s, %llu samples -> %s.pk48, %llu banks left out; written out %.1f s after the stream part ended "
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  268 |             "(queued at most %zu banks and %zu MB packed)", how == End::Cut ? "cut short" : "done",
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:15:55: note: in definition of macro ‘KP_LOGI’
+   15 | #define KP_LOGI(...) ::kp::logf(::kp::LogLevel::Info, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+[72/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/sweep.cpp.obj
+[73/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/thread_placement.cpp.obj
+/tmp/tmp.6i2wHFNkQB/native/radio/thread_placement.cpp:15: warning: "NOMINMAX" redefined
+   15 | #define NOMINMAX
+      | 
+In file included from /usr/lib/gcc/x86_64-w64-mingw32/13-posix/include/c++/x86_64-w64-mingw32/bits/c++config.h:679,
+                 from /usr/lib/gcc/x86_64-w64-mingw32/13-posix/include/c++/cstdint:38,
+                 from /tmp/tmp.6i2wHFNkQB/native/radio/thread_placement.h:4,
+                 from /tmp/tmp.6i2wHFNkQB/native/radio/thread_placement.cpp:1:
+/usr/lib/gcc/x86_64-w64-mingw32/13-posix/include/c++/x86_64-w64-mingw32/bits/os_defines.h:45: note: this is the location of the previous definition
+   45 | #define NOMINMAX 1
+      | 
+[74/132] Building CXX object CMakeFiles/fpvdroid_radio.dir/radio/hdz_watch.cpp.obj
+In file included from /tmp/tmp.6i2wHFNkQB/native/radio/hdz_watch.cpp:13:
+/tmp/tmp.6i2wHFNkQB/native/radio/hdz_watch.cpp: In member function ‘void kp::HdzWatch::frontend_loop()’:
+/tmp/tmp.6i2wHFNkQB/native/radio/hdz_watch.cpp:376:17: warning: unknown conversion type character ‘z’ in format [-Wformat=]
+  376 |         KP_LOGW("stall: HDZero front end: %.1f ms since the block before, queue %zu of %zu, busy %.0f of the last %.0f "
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  377 |                 "ms, dropped %llu", gap * 1e3, depth, kFrontEndQueue, load.busy_s() * 1e3, load.span_s() * 1e3,
+      |                 ~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:16:55: note: in definition of macro ‘KP_LOGW’
+   16 | #define KP_LOGW(...) ::kp::logf(::kp::LogLevel::Warn, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/hdz_watch.cpp:376:82: note: format string is defined here
+  376 |         KP_LOGW("stall: HDZero front end: %.1f ms since the block before, queue %zu of %zu, busy %.0f of the last %.0f "
+      |                                                                                  ^
+/tmp/tmp.6i2wHFNkQB/native/radio/hdz_watch.cpp:376:17: warning: unknown conversion type character ‘z’ in format [-Wformat=]
+  376 |         KP_LOGW("stall: HDZero front end: %.1f ms since the block before, queue %zu of %zu, busy %.0f of the last %.0f "
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  377 |                 "ms, dropped %llu", gap * 1e3, depth, kFrontEndQueue, load.busy_s() * 1e3, load.span_s() * 1e3,
+      |                 ~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:16:55: note: in definition of macro ‘KP_LOGW’
+   16 | #define KP_LOGW(...) ::kp::logf(::kp::LogLevel::Warn, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/hdz_watch.cpp:376:89: note: format string is defined here
+  376 |         KP_LOGW("stall: HDZero front end: %.1f ms since the block before, queue %zu of %zu, busy %.0f of the last %.0f "
+      |                                                                                         ^
+/tmp/tmp.6i2wHFNkQB/native/radio/hdz_watch.cpp:376:17: warning: format ‘%f’ expects argument of type ‘double’, but argument 4 has type ‘long long unsigned int’ [-Wformat=]
+  376 |         KP_LOGW("stall: HDZero front end: %.1f ms since the block before, queue %zu of %zu, busy %.0f of the last %.0f "
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  377 |                 "ms, dropped %llu", gap * 1e3, depth, kFrontEndQueue, load.busy_s() * 1e3, load.span_s() * 1e3,
+      |                 ~~~~~~~~~~~~~~~~~~             ~~~~~
+      |                                                |
+      |                                                long long unsigned int
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:16:55: note: in definition of macro ‘KP_LOGW’
+   16 | #define KP_LOGW(...) ::kp::logf(::kp::LogLevel::Warn, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/hdz_watch.cpp:376:101: note: format string is defined here
+  376 |         KP_LOGW("stall: HDZero front end: %.1f ms since the block before, queue %zu of %zu, busy %.0f of the last %.0f "
+      |                                                                                                  ~~~^
+      |                                                                                                     |
+      |                                                                                                     double
+      |                                                                                                  %.0lld
+/tmp/tmp.6i2wHFNkQB/native/radio/hdz_watch.cpp:376:17: warning: format ‘%f’ expects argument of type ‘double’, but argument 5 has type ‘long long unsigned int’ [-Wformat=]
+  376 |         KP_LOGW("stall: HDZero front end: %.1f ms since the block before, queue %zu of %zu, busy %.0f of the last %.0f "
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  377 |                 "ms, dropped %llu", gap * 1e3, depth, kFrontEndQueue, load.busy_s() * 1e3, load.span_s() * 1e3,
+      |                 ~~~~~~~~~~~~~~~~~~                    ~~~~~~~~~~~~~~
+      |                                                       |
+      |                                                       long long unsigned int
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:16:55: note: in definition of macro ‘KP_LOGW’
+   16 | #define KP_LOGW(...) ::kp::logf(::kp::LogLevel::Warn, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/hdz_watch.cpp:376:118: note: format string is defined here
+  376 |         KP_LOGW("stall: HDZero front end: %.1f ms since the block before, queue %zu of %zu, busy %.0f of the last %.0f "
+      |                                                                                                                   ~~~^
+      |                                                                                                                      |
+      |                                                                                                                      double
+      |                                                                                                                   %.0lld
+/tmp/tmp.6i2wHFNkQB/native/radio/hdz_watch.cpp:376:17: warning: format ‘%llu’ expects argument of type ‘long long unsigned int’, but argument 6 has type ‘double’ [-Wformat=]
+  376 |         KP_LOGW("stall: HDZero front end: %.1f ms since the block before, queue %zu of %zu, busy %.0f of the last %.0f "
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  377 |                 "ms, dropped %llu", gap * 1e3, depth, kFrontEndQueue, load.busy_s() * 1e3, load.span_s() * 1e3,
+      |                 ~~~~~~~~~~~~~~~~~~                                    ~~~~~~~~~~~~~~~~~~~
+      |                                                                                     |
+      |                                                                                     double
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:16:55: note: in definition of macro ‘KP_LOGW’
+   16 | #define KP_LOGW(...) ::kp::logf(::kp::LogLevel::Warn, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/radio/hdz_watch.cpp:377:33: note: format string is defined here
+  377 |                 "ms, dropped %llu", gap * 1e3, depth, kFrontEndQueue, load.busy_s() * 1e3, load.span_s() * 1e3,
+      |                              ~~~^
+      |                                 |
+      |                                 long long unsigned int
+      |                              %f
+/tmp/tmp.6i2wHFNkQB/native/radio/hdz_watch.cpp:376:17: warning: too many arguments for format [-Wformat-extra-args]
+  376 |         KP_LOGW("stall: HDZero front end: %.1f ms since the block before, queue %zu of %zu, busy %.0f of the last %.0f "
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  377 |                 "ms, dropped %llu", gap * 1e3, depth, kFrontEndQueue, load.busy_s() * 1e3, load.span_s() * 1e3,
+      |                 ~~~~~~~~~~~~~~~~~~
+/tmp/tmp.6i2wHFNkQB/native/dsp/log.h:16:55: note: in definition of macro ‘KP_LOGW’
+   16 | #define KP_LOGW(...) ::kp::logf(::kp::LogLevel::Warn, __VA_ARGS__)
+      |                                                       ^~~~~~~~~~~
+[75/132] Building CXX object wifi-sdr/CMakeFiles/wsdrcore.dir/src/rtlreg.cpp.obj
+[76/132] Building CXX object CMakeFiles/FpvDesktop.dir/tmp/tmp.6i2wHFNkQB/desktop/viewer.cpp.obj
+[77/132] Building CXX object wifi-sdr/CMakeFiles/wsdrcore.dir/src/session.cpp.obj
+[78/132] Building CXX object wifi-sdr/CMakeFiles/wsdrcore.dir/src/cpu88xx.cpp.obj
+In file included from /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/hal/hal8822b_fw.h:4,
+                 from /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/src/cpu88xx.cpp:7:
+/tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/hal/drv_types.h:56:17: warning: ‘uint32_t PHY_CalculateBitShift(uint32_t)’ defined but not used [-Wunused-function]
+   56 | static uint32_t PHY_CalculateBitShift(uint32_t BitMask) {
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+[79/132] Building CXX object wifi-sdr/CMakeFiles/wsdrcore.dir/src/la88xx.cpp.obj
+[80/132] Building CXX object wifi-sdr/CMakeFiles/wsdrcore.dir/src/c2h88xx.cpp.obj
+[81/132] Building CXX object wifi-sdr/CMakeFiles/wsdrcore.dir/src/cpu8822c.cpp.obj
+In file included from /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/hal/hal8822c_fw.h:4,
+                 from /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/src/cpu8822c.cpp:7:
+/tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/hal/drv_types.h:56:17: warning: ‘uint32_t PHY_CalculateBitShift(uint32_t)’ defined but not used [-Wunused-function]
+   56 | static uint32_t PHY_CalculateBitShift(uint32_t BitMask) {
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+[82/132] Building CXX object wifi-sdr/CMakeFiles/wsdrcore.dir/src/stream_cu.cpp.obj
+[83/132] Building CXX object wifi-sdr/CMakeFiles/wsdrcore.dir/src/stream88xx.cpp.obj
+[84/132] Building CXX object wifi-sdr/CMakeFiles/wsdrcore.dir/src/usbmode.cpp.obj
+[85/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/ParsedRadioPacket.cpp.obj
+[86/132] Building C object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/Radiotap.c.obj
+/tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/src/Radiotap.c: In function ‘ieee80211_radiotap_iterator_init’:
+/tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/src/Radiotap.c:225:28: warning: taking address of packed member of ‘struct ieee80211_radiotap_header’ may result in an unaligned pointer value [-Waddress-of-packed-member]
+  225 |   iterator->_next_bitmap = &radiotap_header->it_present; // NOLINT(clang-diagnostic-address-of-packed-member)
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[87/132] Building CXX object wifi-sdr/CMakeFiles/wsdrcore.dir/src/ntsc_compose.cpp.obj
+[88/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/RadiotapBuilder.cpp.obj
+[89/132] Building CXX object wifi-sdr/CMakeFiles/wsdrcore.dir/src/receiver.cpp.obj
+[90/132] Building CXX object wifi-sdr/CMakeFiles/wsdrcore.dir/src/vtx.cpp.obj
+[91/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/UsbDeviceLock.cpp.obj
+[92/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/TxMode.cpp.obj
+[93/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/TxPower.cpp.obj
+[94/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/LinkHealth.cpp.obj
+[95/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/chanmig/ChannelScore.cpp.obj
+[96/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/RtlAdapter.cpp.obj
+[97/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/chanmig/MigGate.cpp.obj
+[98/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/SignalStop.cpp.obj
+[99/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/UsbOpen.cpp.obj
+[100/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/UsbTransport.cpp.obj
+[101/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/PhyTableLoader.cpp.obj
+[102/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/sensing/SenseWindow.cpp.obj
+[103/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/WiFiDriver.cpp.obj
+[104/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/LaCapture.cpp.obj
+[105/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar2/HalJaguar2.cpp.obj
+[106/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar2/Phy8822bTables.cpp.obj
+[107/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar2/RtlJaguar2Device.cpp.obj
+In file included from /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/src/jaguar2/FrameParserJaguar2.h:8,
+                 from /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/src/jaguar2/RtlJaguar2Device.cpp:28:
+/tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/hal/basic_types.h:22: warning: "le32_to_cpu" redefined
+   22 | #define le32_to_cpu(x) ((__u32)(x))
+      | 
+In file included from /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/src/RadiotapPeek.h:19,
+                 from /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/src/jaguar2/RtlJaguar2Device.cpp:20:
+/tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/src/ieee80211_radiotap.h:26: note: this is the location of the previous definition
+   26 | #define le32_to_cpu(x) (x)
+      | 
+/tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/hal/basic_types.h:24: warning: "le16_to_cpu" redefined
+   24 | #define le16_to_cpu(x) ((__u16)(x))
+      | 
+/tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/src/ieee80211_radiotap.h:22: note: this is the location of the previous definition
+   22 | #define le16_to_cpu(x) (x)
+      | 
+[108/132] Building C object wifi-sdr/devourer/CMakeFiles/devourer.dir/hal/hal8822b_fw.c.obj
+[109/132] Building C object wifi-sdr/devourer/CMakeFiles/devourer.dir/hal/phydm/rtl8822b/Hal8822b_PhyTables.c.obj
+[110/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar2/HalmacJaguar2Fw.cpp.obj
+[111/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar2/HalmacJaguar2MacInit.cpp.obj
+[112/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar2/Halrf8822b.cpp.obj
+[113/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar3/HalmacJaguar3Fw.cpp.obj
+[114/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar3/HalJaguar3.cpp.obj
+[115/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar3/HalmacJaguar3MacInit.cpp.obj
+[116/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar3/PhyTableLoaderJaguar3.cpp.obj
+[117/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar3/Phy8822cTables.cpp.obj
+[118/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar3/RtlJaguar3Device.cpp.obj
+In file included from /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/src/jaguar3/FrameParserJaguar3.h:10,
+                 from /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/src/jaguar3/RtlJaguar3Device.cpp:28:
+/tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/hal/basic_types.h:22: warning: "le32_to_cpu" redefined
+   22 | #define le32_to_cpu(x) ((__u32)(x))
+      | 
+In file included from /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/src/RadiotapPeek.h:19,
+                 from /tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/src/jaguar3/RtlJaguar3Device.cpp:19:
+/tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/src/ieee80211_radiotap.h:26: note: this is the location of the previous definition
+   26 | #define le32_to_cpu(x) (x)
+      | 
+/tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/hal/basic_types.h:24: warning: "le16_to_cpu" redefined
+   24 | #define le16_to_cpu(x) ((__u16)(x))
+      | 
+/tmp/tmp.6i2wHFNkQB/third_party/wifi-sdr/external/devourer/src/ieee80211_radiotap.h:22: note: this is the location of the previous definition
+   22 | #define le16_to_cpu(x) (x)
+      | 
+[119/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar3/PhydmRuntimeJaguar3.cpp.obj
+[120/132] Building C object wifi-sdr/devourer/CMakeFiles/devourer.dir/hal/phydm/rtl8822c/Hal8822c_PhyTables.c.obj
+[121/132] Building C object wifi-sdr/devourer/CMakeFiles/devourer.dir/hal/phydm/rtl8822c/Hal8822c_IqkNctl.c.obj
+[122/132] Building C object wifi-sdr/devourer/CMakeFiles/devourer.dir/hal/hal8822c_fw.c.obj
+[123/132] Building C object wifi-sdr/devourer/CMakeFiles/devourer.dir/hal/phydm/rtl8822e/Hal8822e_PhyTables.c.obj
+[124/132] Building C object wifi-sdr/devourer/CMakeFiles/devourer.dir/hal/hal8822e_fw.c.obj
+[125/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar3/Phy8822eTables.cpp.obj
+[126/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar3/RadioManagementJaguar3.cpp.obj
+[127/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar3/Halrf8822c.cpp.obj
+[128/132] Building CXX object wifi-sdr/devourer/CMakeFiles/devourer.dir/src/jaguar3/Halrf8822e.cpp.obj
+[129/132] Linking CXX static library wifi-sdr/devourer/libdevourer.a
+[130/132] Linking CXX static library wifi-sdr/libwsdrcore.a
+[131/132] Linking CXX static library libfpvdroid_radio.a
+[132/132] Linking CXX executable FpvDesktop.exe
+	DLL Name: libusb-1.0.dll
+	DLL Name: GDI32.dll
+	DLL Name: KERNEL32.dll
+	DLL Name: msvcrt.dll
+	DLL Name: libwinpthread-1.dll
+	DLL Name: USER32.dll
+Created dist/FpvDesktop.exe

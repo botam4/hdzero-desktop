@@ -1,0 +1,54 @@
+fpvDROID Desktop  |  experimental Windows x64 source port v5
+
+Built from your Auburn/fpvDROID archive, commit
+3912f31b2db9358e6c08ee8f266e5685d094f433. GPL-2.0-only. See COPYING,
+THIRD_PARTY_NOTICES.md and the upstream README for credits.
+Changes in desktop/, native/CMakeLists.txt and native/radio/thread_placement.cpp
+add a Windows viewer, frame conversion, Windows thread priorities and a build.
+This kit includes the port and modified source files only. The build downloads the remaining source automatically.
+
+BUILD ON WINDOWS
+1. Extract the entire ZIP into a writable folder on a local disk.
+2. The build uses Ubuntu 24.04 under WSL. If missing, run in administrator PowerShell
+   wsl --install -d Ubuntu-24.04
+   Restart if prompted. Launch Ubuntu 24.04 once and create its Linux user and password.
+3. Double-click Build-Windows.cmd. It asks for the Linux password to install
+   compiler packages in Ubuntu. Nothing appears while typing the password.
+   The build downloads the pinned source dependencies from GitHub and builds
+   the radio firmware, libusb and viewer. Keep the internet connected.
+4. On success open dist/FpvDesktop.exe in Windows. Keep the DLL files beside it.
+   WSL is only used to build. Do not forward the adapter to WSL.
+   If the build fails, share the end of build.log for diagnosis.
+
+Alternative for developers: run bash desktop/build.sh on Ubuntu 24.04 with the
+packages in desktop/dependencies.txt installed. An optional manual GitHub
+Actions workflow is included. No workflow has been run or repository published.
+
+BENCH TEST
+Close the Android emulator and browser tabs using the adapter. Connect only
+one compatible RTL8812BU adapter directly to USB 3. Use your existing WinUSB
+setup. The program opens the first matching adapter. It does not change drivers.
+Start on HDZero Raceband 5 (5806 MHz). Match your actual transmitter channel.
+Keys 1-8 retune Raceband. H selects HDZero, A analog, S stops, R retries,
+F toggles fullscreen, Esc exits fullscreen. Each retune reopens the receiver
+and may take several seconds. Stop before unplugging. Fullscreen hides stats.
+The viewer clears old frames after 600 ms. Banks should increase while sampling.
+Zero banks means the receiver has no data to decode. A rising count with no
+picture warrants checking the channel, video mode and drop/restart counters.
+receiver.log in the current working folder is replaced at startup. It includes
+radio diagnostics and one status line per second. Close the app after testing.
+
+LIMITS
+Prototype for bench tests only. Do not fly using this viewer. No validation of
+Windows compilation, USB stability, latency, or live reception yet. No channel scan,
+OSD overlay, DVR or automatic reconnect. The display uses GDI and shows completed
+frames, with a default widescreen aspect for HDZero until metadata is available.
+No Windows binary or submodule sources are included. The build uses a temporary
+checkout to recover exact submodule revisions, then overlays native/ and desktop/.
+
+v5 uses libusb v1.0.30 with experimental WinUSB RAW_IO on bulk IN 0x84.
+Check receiver.log for RAW_IO ON or OFF. The displayed loss is cumulative.
+To compare without RAW_IO, launch from PowerShell in dist with
+$env:FPV_RAW_IO="0"
+.\FpvDesktop.exe
+Close that terminal to clear the override. Keep the v5 DLLs with the v5 EXE.
